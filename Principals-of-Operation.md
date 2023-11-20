@@ -15,5 +15,8 @@ To "turn on" a PNP transistor so that the channel from emitter to collector open
 
 ![](https://github.com/TheSaturdayThing/TinkerPo/blob/main/images/pnp-transistor-explanation.png)
 
-Since you also need to account for the internal emitter to base PN junction voltage drop of approximately 0.7V, if the emitter is at 5.0V, the base needs to be at 4.3V or less. In addition, the collector needs to be at a lower voltage relative to the base in order for current to flow from the emitter to collector.  
-If the base voltage is higher than 4.3V, than the transistor will be "off" and no current will flow from the emitter to the collector.
+Since you also need to account for the internal emitter to base PN junction voltage drop of approximately 0.7 V, if the emitter is at 5.0V, the base needs to be at 4.3 V or less. In addition, the collector needs to be at a lower voltage relative to the base in order for current to flow from the emitter to collector.  
+If the base voltage is higher than 4.3 V, than the transistor will be "off" and no current will flow from the emitter to the collector.
+
+If we want to turn on Q1, we need to limit the current draw at the control pin using the R1 resistor. When grounding the control pin, the 100 ohm resistor shown will limit the current flow to (4.3 V - 0 V)/100 ohm = 0.043 amps.  
+(Note that an Arduino Uno's GPIO pins can each only sink 40 mA, so a larger current limiting resistor would be needed for that application.)
