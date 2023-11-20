@@ -11,7 +11,7 @@ For analysis we will look at  this simplified circuit of a 2x2 matrix design fro
 The column selection of [D1,D3], [D2,D4] is controlled by the Q1 and Q2 PNP bipolar junction transistors,  
 and the row selection of [D1,D2], [D3,D4] is controlled by the Q3 and Q4 NPN bipolar junction transistors.
 
-To "turn on" a PNP transistor so that the channel from emitter to collector opens, you need to have the voltage on the base lower than that on the emitter (i.e. the base-emitter junction is in "forward bias") and the voltage on the base must be higher than that on the collector (i.e. the base-collector junction is in "reverse bias").
+For switching the "high side" voltage of the circuit, we want to "turn on" a PNP transistor so that the channel from emitter to collector opens; this requires that the voltage on the base be lower than that on the emitter (i.e. the base-emitter junction is in "forward bias") and that the voltage on the base be higher than that on the collector (i.e. the base-collector junction is in "reverse bias").
 
 ![](https://github.com/TheSaturdayThing/TinkerPo/blob/main/images/pnp-transistor-explanation.png)
 
@@ -20,3 +20,5 @@ If the base voltage is higher than 4.3 V, than the transistor will be "off" and 
 
 If we want to turn on Q1, we need to limit the current draw at the control pin using the R1 resistor. When grounding the control pin, the 100 ohm resistor shown will limit the current flow to (4.3 V - 0 V)/100 ohm = 0.043 amps.  
 (Note that an Arduino Uno's GPIO pins can each only sink 40 mA, so a larger current limiting resistor would be needed for that application.)
+
+For switching the "low side" grounding of the circuit, we want to "turn on" an NPN transistor .... [to be continued]
