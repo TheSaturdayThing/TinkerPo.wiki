@@ -22,3 +22,5 @@ If we want to turn on Q1, we need to limit the current draw at the control pin u
 (Note that an Arduino Uno's GPIO pins can each only sink 40 mA, so a larger current limiting resistor would be needed for that application.)
 
 For switching the "low side" grounding of the circuit, we want to "turn on" an NPN transistor .... [to be continued]
+
+![](https://github.com/TheSaturdayThing/TinkerPo/blob/main/images/npn-transistor-explanation.png)
