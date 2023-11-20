@@ -6,7 +6,7 @@ For analysis we will look at  this simplified circuit of a 2x2 matrix design fro
 
 ![](https://github.com/TheSaturdayThing/TinkerPo/blob/main/images/4x4%20LED.png)
 
-(note that the components shown are slightly different than the ones on the 16 x 8 board).
+(Note that the components shown are slightly different than the ones on the 8x16 board).
    
 The column selection of [D1,D3], [D2,D4] is controlled by the Q1 and Q2 PNP bipolar junction transistors,  
 and the row selection of [D1,D2], [D3,D4] is controlled by the Q3 and Q4 NPN bipolar junction transistors.
