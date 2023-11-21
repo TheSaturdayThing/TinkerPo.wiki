@@ -35,3 +35,5 @@ If we want to turn on Q3, we need to limit the current draw at the control pin u
 
 # LED Operation
 [ TBD : Explain LED voltage drop, current limiting resistor here ]
+
+![](https://github.com/TheSaturdayThing/TinkerPo/blob/main/images/led-resistor-circuit.png)
