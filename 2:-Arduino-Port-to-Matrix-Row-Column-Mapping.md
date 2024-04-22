@@ -1,13 +1,13 @@
 For the 8 row x 16 column LED matrix, 24 control signals are needed.  
-While the Arduino cannot supply power to the matrix board,  
-they need to share a common ground for signal reference.  
+While the Arduino cannot supply the power required by the matrix board,  
+they need to share a common ground as a signal reference.  
 
-Note that besides the standard digital pins, an Arduino's analog pins can be programmed to be used as  
-[GPIO outputs.](https://docs.arduino.cc/learn/microcontrollers/analog-input/)
+Note that besides the standard digital pins, the Arduino's analog pins can be programmed to be used as  
+[digital GPIO pins.](https://docs.arduino.cc/learn/microcontrollers/analog-input/)
 
 
 
-(diagrams from Circuit.io)
+(diagrams from circuito.io)
 
 ### Arduino Mega
 * 54 Digital pins
