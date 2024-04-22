@@ -1,5 +1,5 @@
-For the 16 x 8 LED matrix, 24 control signals are needed.  
-While the Arduino cannot supply power to the Matrix board,  
+For the 8 row x 16 column LED matrix, 24 control signals are needed.  
+While the Arduino cannot supply power to the matrix board,  
 they need to share a common ground for signal reference.  
 
 Note that besides the standard digital pins, an Arduino's analog pins can be programmed to be used as  
